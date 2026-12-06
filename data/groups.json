@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-remotejobs",
+    "title": "r/RemoteJobs \u2014 Remote Job Listings & Openings",
+    "platform": "Reddit",
+    "category": "Remote Jobs",
+    "memberCount": "185,000+ members",
+    "description": "Direct subreddit for remote job postings across software engineering, customer support, marketing, product design, and remote sales.",
+    "joinUrl": "https://www.reddit.com/r/RemoteJobs/",
+    "tags": [
+      "remotejobs",
+      "hiring",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "telegram-remoteworking",
     "title": "Remote Working Global Telegram Hub",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -625,24 +644,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-remotejobs",
-    "title": "r/RemoteJobs \u2014 Remote Job Listings & Openings",
-    "platform": "Reddit",
-    "category": "Remote Jobs",
-    "memberCount": "185,000+ members",
-    "description": "Direct subreddit for remote job postings across software engineering, customer support, marketing, product design, and remote sales.",
-    "joinUrl": "https://www.reddit.com/r/RemoteJobs/",
-    "tags": [
-      "remotejobs",
-      "hiring",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-workfromhome",
