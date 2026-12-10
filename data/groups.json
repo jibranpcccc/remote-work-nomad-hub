@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-sidehustle",
+    "title": "r/sidehustle \u2014 Digital Side Projects & Micro Ventures",
+    "platform": "Reddit",
+    "category": "Freelance Tech",
+    "memberCount": "450,000+ members",
+    "description": "Forum for discussing secondary income sources, e-commerce, digital products, newsletter publishing, and remote consulting ventures.",
+    "joinUrl": "https://www.reddit.com/r/sidehustle/",
+    "tags": [
+      "sidehustle",
+      "entrepreneurship",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "reddit-beermoney",
     "title": "r/beermoney \u2014 Online Micro-Earnings & Research Panels",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -701,24 +720,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-sidehustle",
-    "title": "r/sidehustle \u2014 Digital Side Projects & Micro Ventures",
-    "platform": "Reddit",
-    "category": "Freelance Tech",
-    "memberCount": "450,000+ members",
-    "description": "Forum for discussing secondary income sources, e-commerce, digital products, newsletter publishing, and remote consulting ventures.",
-    "joinUrl": "https://www.reddit.com/r/sidehustle/",
-    "tags": [
-      "sidehustle",
-      "entrepreneurship",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "discord-theprogrammershangout",
