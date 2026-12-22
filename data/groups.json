@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-solopreneur",
+    "title": "r/solopreneur \u2014 Solo Digital Business Founders",
+    "platform": "Reddit",
+    "category": "Digital Nomads",
+    "memberCount": "80,000+ members",
+    "description": "Exchange for solo creators, micro-SaaS builders, and digital nomads operating profitable location-independent one-person businesses.",
+    "joinUrl": "https://www.reddit.com/r/solopreneur/",
+    "tags": [
+      "solopreneur",
+      "micro-saas",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "reddit-careerguidance",
     "title": "r/careerguidance \u2014 Remote Career Transition Forum",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -777,24 +796,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-solopreneur",
-    "title": "r/solopreneur \u2014 Solo Digital Business Founders",
-    "platform": "Reddit",
-    "category": "Digital Nomads",
-    "memberCount": "80,000+ members",
-    "description": "Exchange for solo creators, micro-SaaS builders, and digital nomads operating profitable location-independent one-person businesses.",
-    "joinUrl": "https://www.reddit.com/r/solopreneur/",
-    "tags": [
-      "solopreneur",
-      "micro-saas",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-entrepreneur",
