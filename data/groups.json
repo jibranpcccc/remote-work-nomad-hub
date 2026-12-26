@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-entrepreneur",
+    "title": "r/Entrepreneur \u2014 Digital & Remote Ventures",
+    "platform": "Reddit",
+    "category": "Digital Nomads",
+    "memberCount": "3,500,000+ members",
+    "description": "The premier Reddit business community featuring real case studies, remote startup growth tactics, and international scaling advice.",
+    "joinUrl": "https://www.reddit.com/r/Entrepreneur/",
+    "tags": [
+      "entrepreneur",
+      "business",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "reddit-solopreneur",
     "title": "r/solopreneur \u2014 Solo Digital Business Founders",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -796,24 +815,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-entrepreneur",
-    "title": "r/Entrepreneur \u2014 Digital & Remote Ventures",
-    "platform": "Reddit",
-    "category": "Digital Nomads",
-    "memberCount": "3,500,000+ members",
-    "description": "The premier Reddit business community featuring real case studies, remote startup growth tactics, and international scaling advice.",
-    "joinUrl": "https://www.reddit.com/r/Entrepreneur/",
-    "tags": [
-      "entrepreneur",
-      "business",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-webdev",
