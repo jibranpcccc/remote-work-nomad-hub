@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-upwork",
+    "title": "r/Upwork \u2014 Top Rated Freelancer Strategies",
+    "platform": "Reddit",
+    "category": "Freelance Tech",
+    "memberCount": "135,000+ members",
+    "description": "Independent community of Upwork freelancers and clients sharing profile optimization tactics, proposal writing, and contract navigation.",
+    "joinUrl": "https://www.reddit.com/r/Upwork/",
+    "tags": [
+      "upwork",
+      "freelance-tips",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "reddit-webdev",
     "title": "r/webdev \u2014 Web Development & Remote Contractors",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -834,24 +853,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-upwork",
-    "title": "r/Upwork \u2014 Top Rated Freelancer Strategies",
-    "platform": "Reddit",
-    "category": "Freelance Tech",
-    "memberCount": "135,000+ members",
-    "description": "Independent community of Upwork freelancers and clients sharing profile optimization tactics, proposal writing, and contract navigation.",
-    "joinUrl": "https://www.reddit.com/r/Upwork/",
-    "tags": [
-      "upwork",
-      "freelance-tips",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-fiverr",
