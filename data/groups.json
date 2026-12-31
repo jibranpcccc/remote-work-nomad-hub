@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-fiverr",
+    "title": "r/Fiverr \u2014 Digital Freelancer & Gig Economy",
+    "platform": "Reddit",
+    "category": "Freelance Tech",
+    "memberCount": "65,000+ members",
+    "description": "Dedicated subreddit for Fiverr sellers and buyers discussing gig algorithms, client relations, Pro verification, and workflow automation.",
+    "joinUrl": "https://www.reddit.com/r/Fiverr/",
+    "tags": [
+      "fiverr",
+      "gig-economy",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "reddit-upwork",
     "title": "r/Upwork \u2014 Top Rated Freelancer Strategies",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -853,24 +872,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-fiverr",
-    "title": "r/Fiverr \u2014 Digital Freelancer & Gig Economy",
-    "platform": "Reddit",
-    "category": "Freelance Tech",
-    "memberCount": "65,000+ members",
-    "description": "Dedicated subreddit for Fiverr sellers and buyers discussing gig algorithms, client relations, Pro verification, and workflow automation.",
-    "joinUrl": "https://www.reddit.com/r/Fiverr/",
-    "tags": [
-      "fiverr",
-      "gig-economy",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-financialindependence",
