@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-financialindependence",
+    "title": "r/financialindependence \u2014 FIRE & Nomad Wealth Strategy",
+    "platform": "Reddit",
+    "category": "Tax & Residency",
+    "memberCount": "2,200,000+ members",
+    "description": "Pioneering financial independence community helping remote workers invest systematically, optimize taxes, and achieve location independence.",
+    "joinUrl": "https://www.reddit.com/r/financialindependence/",
+    "tags": [
+      "fire",
+      "tax-strategy",
+      "reddit",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "reddit-fiverr",
     "title": "r/Fiverr \u2014 Digital Freelancer & Gig Economy",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -872,24 +891,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "reddit-financialindependence",
-    "title": "r/financialindependence \u2014 FIRE & Nomad Wealth Strategy",
-    "platform": "Reddit",
-    "category": "Tax & Residency",
-    "memberCount": "2,200,000+ members",
-    "description": "Pioneering financial independence community helping remote workers invest systematically, optimize taxes, and achieve location independence.",
-    "joinUrl": "https://www.reddit.com/r/financialindependence/",
-    "tags": [
-      "fire",
-      "tax-strategy",
-      "reddit",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-startups",
